@@ -1,0 +1,20 @@
+node_modules/
+dist/
+*.tgz
+
+# Minecraft server files (users download their own)
+minecraft-server/
+backups/
+
+# Test artifacts
+test-e2e.mjs
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
